@@ -4,10 +4,7 @@ import com.daylight.auth.dto.LoginRequest;
 import com.daylight.auth.dto.RegisterRequest;
 import com.daylight.auth.service.AuthService;
 import org.springframework.http.ResponseEntity;
-import org.springframework.web.bind.annotation.PostMapping;
-import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
 
 @RestController
 @RequestMapping("/api/v1/auth")
@@ -30,5 +27,12 @@ public class AuthController {
     ResponseEntity<LoginRequest> login(@RequestBody LoginRequest loginRequest){
         return ResponseEntity.ok(loginRequest);
     }
+
+    @GetMapping("/profile")
+    void getProfile(){}
+    void getUserById(){};
+    void getAllUsers(){};
+    void updateProfile(){};
+    void deleteProfile(){};
 
 }
